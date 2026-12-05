@@ -15,7 +15,7 @@ and copy this file into that repository as README.md. Replace the link placehold
 </p>
 
 <p align="center">
-  <a href="https://github.com/Touqeer_Ishqaue">GitHub</a> ·
+  <a href="https://github.com/TouqeerIshaque">GitHub</a> ·
   <a href="https://www.linkedin.com/in/muhammadtouqeerishaque/">LinkedIn</a> ·
   <a href="mailto:touqeerishaq@icloud.com">Email</a>
 </p>
