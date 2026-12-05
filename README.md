@@ -61,9 +61,9 @@ For badge options, see https://shields.io/ and https://simpleicons.org/.
 ## Website projects
 
 1. www.scentspk.com
-2. tradus.ae
-3. sanasmakeup.com
-4. mastermechanics.ae
+2. www.tradus.ae
+3. www.sanasmakeup.com
+4. www.mastermechanics.ae
 
    
 ## What I'm working toward
@@ -74,9 +74,8 @@ My goal is to combine my development background with strong operational skills: 
 
 I’m open to connecting with developers and DevOps professionals, learning from the community, and collaborating on practical projects.
 
-- LinkedIn: [YOUR LINKEDIN PROFILE](https://www.linkedin.com/in/YOUR_LINKEDIN/)
-- Email: [YOUR_EMAIL](mailto:YOUR_EMAIL)
+
 
 ---
 
-<p align="center"><em>Learning, building, and improving one project at a time.</em></p>
+<p align="center"><em>Learning, building, and improving one project at a time ❤️.</em></p>
