@@ -15,9 +15,9 @@ and copy this file into that repository as README.md. Replace the link placehold
 </p>
 
 <p align="center">
-  <a href="https://github.com/YOUR_USERNAME">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">LinkedIn</a> ·
-  <a href="mailto:YOUR_EMAIL">Email</a>
+  <a href="https://github.com/Touqeer_Ishqaue">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/muhammadtouqeerishaque/">LinkedIn</a> ·
+  <a href="mailto:touqeerishaq@icloud.com">Email</a>
 </p>
 
 ---
@@ -31,7 +31,7 @@ I enjoy solving practical problems, learning by building, and connecting the wor
 - 📱 **Previously:** iOS application development
 - 🌐 **Also:** WordPress websites and customization
 - ⚙️ **Now learning:** DevOps, automation, and cloud infrastructure
-- 📍 **Based in:** [City, Country]
+- 📍 **Based in:** Karachi, Pakistan
 - 💬 **Ask me about:** iOS, WordPress, or my DevOps learning journey
 
 ## My current DevOps journey
@@ -58,14 +58,14 @@ I’m developing hands-on skills in areas such as:
 For badge options, see https://shields.io/ and https://simpleicons.org/.
 -->
 
-## Featured projects
+## Website projects
 
-Add a few repositories here as you publish or update projects. Pin these same projects on your GitHub profile.
+1. www.scentspk.com
+2. tradus.ae
+3. sanasmakeup.com
+4. mastermechanics.ae
 
-- **[Project name](https://github.com/YOUR_USERNAME/PROJECT_ONE)** — [What it does and what you built or learned.]
-- **[Project name](https://github.com/YOUR_USERNAME/PROJECT_TWO)** — [A mobile app, WordPress project, or DevOps lab.]
-- **[Project name](https://github.com/YOUR_USERNAME/PROJECT_THREE)** — [A deployment, automation, or infrastructure project.]
-
+   
 ## What I'm working toward
 
 My goal is to combine my development background with strong operational skills: building useful software, automating delivery, and helping applications run reliably.
